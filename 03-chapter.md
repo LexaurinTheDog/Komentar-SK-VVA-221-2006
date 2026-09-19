@@ -1,7 +1,7 @@
 ## Kapitola 03
 
 ### § 47
-**Doslovné znění:**
+**Doslovné znenie:**
 > Všeobecné ustanovenie
 >
 > Na výkon väzby žien sa vzťahujú ustanovenia tohto zákona, ak ďalej nie je ustanovené inak.
@@ -9,7 +9,7 @@
 Ustanovenie otvára osobitnú úpravu výkonu väzby žien rovnakou legislatívnou technikou, akú zákon používa aj pri iných osobitných kategóriách obvinených (mladiství, cudzinci) - princípom je, že všeobecný režim výkonu väzby platí rovnako pre ženy ako pre mužov, pokiaľ zákon výslovne neustanovuje odchylnú úpravu. Táto konštrukcia zabezpečuje, že osobitné ustanovenia (v tomto prípade nasledujúci § 48) majú povahu lex specialis, ktorá sa uplatní len v rozsahu, v akom sa výslovne odchyľuje od všeobecného režimu, zatiaľ čo vo všetkých ostatných otázkach (ubytovanie mimo plošného štandardu, stravovanie, styk s vonkajším svetom, disciplinárna zodpovednosť mimo výnimiek podľa § 48 ods. 3 a podobne) sa na obvinenú ženu vzťahuje rovnaký právny režim ako na ktoréhokoľvek iného obvineného. Ide teda o legislatívne vyjadrenie zásady rovnakého zaobchádzania podľa § 2 ods. 2 a § 20, ktorá pripúšťa diferenciáciu len tam, kde na to existuje objektívny a rozumný dôvod vyplývajúci z osobitných potrieb tejto skupiny obvinených.
 
 ### § 48
-**Doslovné znění:**
+**Doslovné znenie:**
 > Osobitné ustanovenia
 >
 > (1) Ubytovacia plocha pre obvinenú ženu je najmenej 4 m2; u tehotnej ženy ju nemožno znížiť.
@@ -23,7 +23,7 @@ Ustanovenie konkretizuje tri osobitné garancie pre obvinené ženy, ktoré reag
 Odsek 2 garantuje obvinenej žene každodenné sprchovanie, čo je výrazne nadštandardná úprava oproti všeobecnému pravidlu (podľa ktorého sa sprchovanie mužom umožňuje spravidla v nižšej frekvencii); dôvodom je zohľadnenie hygienických potrieb spojených s menštruačným cyklom a všeobecne vyššími nárokmi na telesnú hygienu žien. Odsek 3 napokon vylučuje uloženie niektorých disciplinárnych trestov tehotnej žene - ide o prísnejšie izolačné formy trestov podľa § 40 ods. 3 písm. e) (celodenné umiestnenie do cely disciplinárneho trestu) a písm. f) (umiestnenie do samoväzby), ako aj trest podľa písmena b), ktoré by vzhľadom na svoju povahu mohli ohroziť zdravý priebeh tehotenstva alebo psychickú a fyzickú kondíciu tehotnej ženy. Zákonodarca tu uprednostňuje ochranu nenarodeného života a zdravia matky pred plnou represívnou funkciou disciplinárneho trestania.
 
 ### § 49
-**Doslovné znění:**
+**Doslovné znenie:**
 > Všeobecné ustanovenie
 >
 > Na výkon väzby cudzincov a osôb bez štátnej príslušnosti sa vzťahujú ustanovenia tohto zákona, ak ďalej nie je ustanovené inak.
@@ -31,7 +31,7 @@ Odsek 2 garantuje obvinenej žene každodenné sprchovanie, čo je výrazne nad�
 Deviaty oddiel druhej hlavy upravuje osobitosti výkonu väzby cudzincov a osôb bez štátnej príslušnosti (apatridov) rovnakou legislatívnou technikou ako predchádzajúci oddiel pri ženách - všeobecný režim zákona sa uplatní v plnom rozsahu, pokiaľ nasledujúci § 50 neustanovuje osobitnú úpravu. Táto konštrukcia je významná najmä z hľadiska medzinárodnoprávnych záväzkov Slovenskej republiky, keďže zaobchádzanie s cudzincami vo výkone väzby podlieha okrem vnútroštátnej úpravy aj požiadavkám vyplývajúcim z Viedenského dohovoru o konzulárnych stykoch a ďalších medzinárodných nástrojov na ochranu práv cudzincov pozbavených osobnej slobody.
 
 ### § 50
-**Doslovné znění:**
+**Doslovné znenie:**
 > Osobitné ustanovenia
 >
 > (1) Cudzinca30) pri prijímaní do väzby ústav poučí v jazyku, ktorému rozumie, a to aj s využitím technických prostriedkov, o jeho práve obracať sa na diplomatickú misiu31) alebo konzulárny úrad32) štátu, ktorého je občanom; osobu bez štátnej príslušnosti ústav poučí v jazyku, ktorému rozumie, a to aj s využitím technických prostriedkov, o práve obracať sa na diplomatickú misiu,31) konzulárny úrad32) alebo medzinárodné orgány, ktorých poslaním je chrániť jeho záujmy.
@@ -51,7 +51,7 @@ Odsek 2 zakladá právo cudzinca a osoby bez štátnej príslušnosti prijať n�
 Odsek 4 rozširuje jazykovú poučovaciu povinnosť ústavu aj na práva, povinnosti a podmienky výkonu väzby všeobecne - nejde teda len o poučenie pri prijatí, ale o priebežnú povinnosť zabezpečiť, aby cudzinec rozumel svojmu právnemu postaveniu počas celého výkonu väzby. Odsek 5 napokon garantuje cudzincom a osobám bez štátnej príslušnosti neodkladnú zdravotnú starostlivosť podľa osobitného predpisu bez ohľadu na to, či majú v Slovenskej republike verejné zdravotné poistenie, čím sa predchádza situácii, keď by nedostatok poistného vzťahu bránil poskytnutiu akútnej zdravotnej pomoci osobe pozbavenej osobnej slobody.
 
 ### § 51
-**Doslovné znění:**
+**Doslovné znenie:**
 > Všeobecná zodpovednosť obvineného
 >
 > Obvinený zodpovedá za škodu spôsobenú zavineným porušením povinnosti alebo zákazu počas výkonu väzby na majetku štátu v správe ústavu alebo generálneho riaditeľstva.
@@ -61,7 +61,7 @@ Treťou hlavou zákona sa uzatvára úprava zaobchádzania s obvineným a otvár
 Ide o zodpovednosť založenú na zavinení (nie objektívnu zodpovednosť bez ohľadu na zavinenie), pričom postačuje akákoľvek forma zavinenia vrátane nedbanlivosti. Skutková podstata je pomerne široká - nezahŕňa len úmyselné poškodenie majetku, ale akékoľvek porušenie povinnosti alebo zákazu vyplývajúceho zo zákona alebo ústavného poriadku (napríklad neopatrné zaobchádzanie s vybavením cely, poškodenie zariadenia pri nedovolenej činnosti), z ktorého vznikla škoda na majetku štátu spravovanom ústavom alebo generálnym riaditeľstvom. Ustanovenie tvorí základ, od ktorého sa v nasledujúcich paragrafoch odvíja osobitná úprava zodpovednosti pri plnení pracovných úloh (§ 52 a § 53) a procesný mechanizmus vymáhania a upúšťania od vymáhania takto vzniknutých pohľadávok (§ 56).
 
 ### § 52
-**Doslovné znění:**
+**Doslovné znenie:**
 > Zodpovednosť obvineného za škodu spôsobenú pri plnení pracovných úloh
 >
 > Obvinený zodpovedá za škodu, ktorú spôsobil zboru zavineným porušením povinností pri plnení pracovných úloh alebo v priamej súvislosti s ním v rozsahu a za podmienok ustanovených v Zákonníku práce.
@@ -69,7 +69,7 @@ Ide o zodpovednosť založenú na zavinení (nie objektívnu zodpovednosť bez o
 Ustanovenie rieši osobitný prípad zodpovednosti obvineného za škodu, ktorá vznikla zboru (nie štátu vo všeobecnosti, ale priamo zboru ako subjektu vystupujúcemu v pozícii obdobnej zamestnávateľovi) v súvislosti s výkonom práce obvineného podľa § 32. Keďže vzťah medzi obvineným zaradeným do práce a zborom nie je klasickým pracovnoprávnym vzťahom založeným pracovnou zmluvou, zákon rieši otázku zodpovednosti za škodu odkazom na Zákonník práce, čím sa na túto zodpovednosť analogicky vzťahujú inštitúty známe z pracovného práva - najmä obmedzenie výšky náhrady škody spôsobenej z nedbanlivosti (na rozdiel od úmyselného spôsobenia škody, kde sa hradí škoda v plnom rozsahu), požiadavka zavinenia a procesné záruky, ktoré chránia zamestnanca (tu obvineného) pred neprimeranou zodpovednosťou. Ide teda o legislatívnu skratku, ktorá preberá vyvážený pracovnoprávny štandard zodpovednosti namiesto prísnejšej všeobecnej zodpovednosti podľa § 51.
 
 ### § 53
-**Doslovné znění:**
+**Doslovné znenie:**
 > Zodpovednosť za škodu spôsobenú obvinenému pri plnení pracovných úloh
 >
 > (1) Za škodu, ktorá vznikla obvinenému porušením právnych povinností pri plnení pracovných úloh alebo v priamej súvislosti s ním, zodpovedá obvinenému zbor podľa Zákonníka práce; rovnako zodpovedá obvinenému za škodu na odložených veciach,34) pri odvracaní škody35) a vzniknutú pracovným úrazom alebo chorobou z povolania.36)
@@ -81,7 +81,7 @@ Ustanovenie je zrkadlovým obrazom § 52 - upravuje opačný smer zodpovednosti,
 Odsek 2 stanovuje dôležitú výnimku - upratovacie práce podľa § 30 ods. 1 písm. j) (ktoré patria medzi práce vykonávané bez nároku na pracovnú odmenu, spravidla ide o údržbu vlastného ubytovacieho priestoru a spoločných priestorov) sa z hľadiska zodpovednosti za škodu nepovažujú za plnenie pracovných úloh. Ak by teda pri takomto upratovaní došlo k poškodeniu zdravia alebo smrti úrazom, nejde o pracovný úraz v zmysle pracovnoprávnej ochrany, ale zbor zodpovedá za takto spôsobenú škodu podľa všeobecného režimu Občianskeho zákonníka - teda podľa miernejšieho štandardu ako pri klasickom pracovnom úraze, čo odzrkadľuje skutočnosť, že ide o činnosť odlišnej povahy od zaradenia do zárobkovej práce.
 
 ### § 54
-**Doslovné znění:**
+**Doslovné znenie:**
 > Všeobecné ustanovenia
 >
 > (1) Ak bol obvinený právoplatným odsudzujúcim rozsudkom uznaný za vinného a bol mu uložený nepodmienečný trest odňatia slobody, je povinný počas výkonu trestu nahradiť štátu trovy spojené s výkonom väzby38) za dobu prvých 90 kalendárnych dní trvania väzby odo dňa dodania do ústavu na výkon väzby; ak ich nemožno uhradiť z pracovnej odmeny, dôchodku, nemocenských dávok a úrazových dávok, môže ústav na ich úhradu použiť peňažné prostriedky, ktoré má obvinený evidované na konte v ústave. Ak odsúdený počas výkonu trestu z objektívnych dôvodov zrážkami z pracovnej odmeny nenahradil trovy spojené s výkonom väzby, záväzok odsúdeného a s ním súvisiaca pohľadávka štátu po ukončení výkonu trestu odňatia slobody zanikne. Rozhodnutie o zastavení výkonu rozhodnutia sa v tomto prípade nevydáva.
@@ -101,7 +101,7 @@ Odsek 2 stanovuje dôležitú výnimku - upratovacie práce podľa § 30 ods. 1 
 Odsek 2 stanovuje výpočtový vzorec dennej sadzby trov vo výške jednej šesťdesiatiny sumy životného minima, s presnými zaokrúhľovacími pravidlami na eurocenty, čím sa zabezpečuje jednotnosť a predvídateľnosť výpočtu naprieč všetkými ústavmi. Odsek 3 taxatívne vymenúva okruh oslobodení od povinnosti hradiť trovy - mladiství do 18 rokov (reflektujúc osobitnú ochranu mladistvých vo výkone väzby), obdobie ústavnej zdravotnej starostlivosti (s výnimkou situácií, keď si obvinený zdravotný stav spôsobil alebo predstieral sám, čo by inak umožňovalo účelové vyhýbanie sa plateniu trov), obdobie účasti na súdnom konaní ako svedok a obdobie dočasného odovzdania na vykonanie úkonov trestného konania podľa § 9 ods. 5, teda časové úseky, počas ktorých obvinený fakticky nepodlieha bežnému režimu výkonu väzby v danom ústave.
 
 ### § 55
-**Doslovné znění:**
+**Doslovné znenie:**
 > Úhrada zvýšených trov výkonu väzby
 >
 > (1) Obvinený je povinný uhradiť zvýšené trovy na jeho stráženie a dopravu vynaložené ústavom, ak
@@ -120,7 +120,7 @@ Na rozdiel od trov výkonu väzby podľa § 54, ktoré vznikajú automaticky (aj
 Odsek 1 písm. b) a c) postihuje iné formy zvýšených nákladov - trvanie na osobnej účasti pri úkonoch orgánov činných v trestnom konaní alebo súdu napriek poučeniu, že účasť nie je nevyhnutná (vrátane prípadného dočasného premiestnenia do iného ústavu za týmto účelom), a náklady spojené s návštevou inej obvinenej alebo odsúdenej osoby v inom ústave, ktorá si tiež vyžaduje eskortu a súvisiace zabezpečenie. Odsek 2 dopĺňa dva ďalšie samostatné dôvody - náklady na toxikologický rozbor, ak bol vyhodnotený ako pozitívny (teda preukázal užitie nepovolenej látky), a náklady na pátranie a predvedenie v prípade úteku obvineného, ktoré môžu byť značné, ak je do pátrania zapojený aj Policajný zbor. Odsek 3 stanovuje rovnakú vekovú výnimku ako pri trovách výkonu väzby (mladiství do 18 rokov) a určuje, že vybraté zvýšené trovy sú príjmom ústavu, nie štátneho rozpočtu vo všeobecnosti, čo motivuje ústavy k dôslednému vymáhaniu.
 
 ### § 56
-**Doslovné znění:**
+**Doslovné znenie:**
 > Spoločné ustanovenia
 >
 > (1) Ústav a generálne riaditeľstvo môže trvale upustiť od vymáhania trov spojených s výkonom väzby a zvýšených trov výkonu väzby
@@ -158,7 +158,7 @@ Odsek 5 rozširuje celý mechanizmus primerane aj na pohľadávky z náhrady šk
 Odsek 9 upravuje dokazovanie príbuzenského, resp. širšie chápaného vzťahu blízkej osoby podľa § 1a písm. d) - relevantné najmä pre účely uplatňovania rôznych práv a povinností súvisiacich s blízkymi osobami obvineného v rámci tohto zákona (napríklad pri vyrozumievaní o úmrtí podľa § 58). Štandardne sa preukazuje verejnými listinami (výpis z matriky, sobášny list, rodný list), pri druhovi a družke potvrdením o spoločnom pobyte alebo domácnosti, pričom zákon reflektuje aj možnosť získania týchto údajov priamo z informačných systémov verejnej správy bez nutnosti predkladania listín, ako aj širšie poňatie dôkazu spoločnej domácnosti a alternatívne preukázanie vzťahu blízkych osôb spoločným rodičovstvom dieťaťa zapísaným v rodnom liste - ide o pragmatické zohľadnenie faktických rodinných väzieb, ktoré nemusia byť formalizované manželstvom. Odsek 10 napokon rieši osobitnú situáciu zrušenia právoplatného odsudzujúceho rozsudku (napríklad na základe mimoriadneho opravného prostriedku) - v takom prípade sa vrátenie už uhradených trov výkonu väzby riadi osobitným predpisom, keďže právny dôvod ich vzniku (právoplatné odsúdenie) dodatočne odpadol.
 
 ### § 57
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Ústav prepustí obvineného z väzby ihneď po doručení písomného príkazu súdu vydaného na základe rozhodnutia o prepustení z väzby alebo po doručení príkazu prokurátora; prepúšťanie sa vykonáva nepretržite.
 >
 > (2) Ak obvinený nemá pri prepustení z väzby odev alebo obuv zodpovedajúce klimatickým podmienkam a peňažné prostriedky na svojom účte na ich zakúpenie, ústav obvinenému bezplatne poskytne primeraný odev alebo obuv.
@@ -174,7 +174,7 @@ Odseky 2 a 3 riešia praktickú, no z hľadiska úspešnej reintegrácie prepust
 Odsek 4 zakotvuje informačnú povinnosť ústavu voči príslušnému orgánu činnému v trestnom konaní alebo súdu, ktorá sa netýka len samotného prepustenia, ale celého životného cyklu väzby konkrétnej osoby - vzatia do väzby, premiestnenia, úteku, úmrtia a napokon prepustenia. Táto priebežná evidenčná a oznamovacia povinnosť umožňuje orgánom činným v trestnom konaní a súdu mať vždy aktuálny prehľad o tom, kde sa obvinený nachádza a v akom je procesnom postavení, čo je nevyhnutné najmä pre plynulosť samotného trestného konania.
 
 ### § 58
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Každý, kto sa dozvedel o úmrtí obvineného alebo našiel mŕtve telo obvineného v miestach, kde sa vykonáva väzba, je povinný takú skutočnosť bezodkladne oznámiť riaditeľovi ústavu alebo ním určenému príslušníkovi zboru.
 >
 > (2) Obvinený vo výkone väzby si povinnosť podľa odseku 1 splní, ak takú skutočnosť oznámi ktorémukoľvek príslušníkovi zboru.
@@ -186,7 +186,7 @@ Odsek 4 zakotvuje informačnú povinnosť ústavu voči príslušnému orgánu �
 Odsek 3 ukladá riaditeľovi ústavu (alebo ním určenému príslušníkovi) rozsiahlu vyrozumievaciu povinnosť voči viacerým subjektom naraz - orgánu činnému v trestnom konaní alebo súdu (ktorý vedie konanie proti zomrelému), prokurátorovi vykonávajúcemu dozor nad zákonnosťou v ústave (ktorého úloha je preveriť, či k úmrtiu nedošlo v dôsledku protiprávneho zaobchádzania), obhajcovi zomrelého, generálnemu riaditeľstvu a napokon blízkej osobe zomrelého v zmysle § 1a písm. d). Toto široké spektrum vyrozumievaných subjektov odráža závažnosť udalosti - úmrtie osoby pozbavenej slobody v starostlivosti štátu si vyžaduje transparentné a rýchle informovanie všetkých, ktorí majú legitímny záujem na objasnení okolností a príčin úmrtia, vrátane prokurátorského dozoru ako záruky proti prípadnému zakrývaniu pochybenia. Odkaz na ďalší postup podľa osobitných predpisov smeruje najmä k procesným pravidlám ohliadky mŕtveho a vyšetrovania príčiny smrti podľa Trestného poriadku a súvisiacich zdravotníckych predpisov.
 
 ### § 59
-**Doslovné znění:**
+**Doslovné znenie:**
 > Dozor
 >
 > Dozor nad zachovávaním zákonnosti v ústave vykonáva prokurátor podľa osobitného predpisu.42)
@@ -194,7 +194,7 @@ Odsek 3 ukladá riaditeľovi ústavu (alebo ním určenému príslušníkovi) ro
 Siedma hlava zákona rozlišuje dva kvalitatívne odlišné mechanizmy dohľadu nad výkonom väzby - dozor a kontrolu, pričom § 59 upravuje prvý z nich. Dozor nad zachovávaním zákonnosti v ústave vykonáva výlučne prokurátor podľa osobitného predpisu upravujúceho pôsobnosť prokuratúry, ktorý zahŕňa oprávnenia navštevovať ústav kedykoľvek bez obmedzenia, nahliadať do spisov, hovoriť s obvinenými bez prítomnosti príslušníkov zboru a v prípade zistenia protiprávneho stavu vydávať záväzné pokyny na jeho odstránenie. Tento prokurátorský dozor sa v systéme kontinentálneho práva tradične odlišuje od kontroly tým, že je zameraný špecificky na zákonnosť postupu ústavu (teda súlad s právnymi predpismi), zatiaľ čo kontrola podľa nasledujúceho § 60 má širší záber zahŕňajúci aj účelnosť a efektívnosť.
 
 ### § 60
-**Doslovné znění:**
+**Doslovné znenie:**
 > Kontrola
 >
 > (1) Kontrolu nad výkonom väzby v ústave vykonávajú:
@@ -210,7 +210,7 @@ Ustanovenie vymenúva okruh subjektov oprávnených vykonávať kontrolu nad vý
 Odsek 2 objasňuje vzťah medzi touto externou kontrolou a vlastnou kontrolnou činnosťou zboru - vymenovanie externých kontrolných subjektov v odseku 1 sa nedotýka toho, že zbor má v rozsahu svojej pôsobnosti súbežne povinnosť vykonávať vlastnú (internú) kontrolnú činnosť. Ide teda o viacvrstvový systém dohľadu, kde sa interná kontrola zboru dopĺňa externou kontrolou politickou (parlament), rezortnou (ministerstvo), organizačnou (generálne riaditeľstvo) a medzinárodnoprávnou (ombudsman, CPT, NPM), čo má zabezpečiť komplexnú ochranu pred zneužitím právomoci pri výkone väzby.
 
 ### § 60a
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Ústav alebo generálne riaditeľstvo koná vo veci:
 > a) disciplinárnej odmeny,
 > b) disciplinárneho previnenia,
@@ -228,7 +228,7 @@ Odsek 2 objasňuje vzťah medzi touto externou kontrolou a vlastnou kontrolnou �
 Odsek 2 explicitne vylučuje aplikáciu všeobecného predpisu o správnom konaní (Správny poriadok), čo je legislatívne riešenie odôvodnené osobitosťami väzobného prostredia - klasický správny proces so svojimi lehotami a formalitami by nebol vhodný pre rýchle a operatívne rozhodovanie v uzavretom prostredí ústavu. Výnimkou je konanie o trovách, na ktoré sa Správny poriadok naďalej vzťahuje, pokiaľ táto hlava neustanovuje inak - dôvodom je zrejme skutočnosť, že konanie o trovách má výraznejšie fiškálny, majetkovoprávny charakter bližší klasickému správnemu konaniu než napríklad disciplinárne konanie. Odsek 3 stanovuje ako základný komunikačný štandard výlučne listinnú (papierovú) podobu úkonov, pokiaľ táto hlava sama neustanovuje inak - ide o odklon od elektronizácie verejnej správy, opodstatnený bezpečnostnými špecifikami uzavretého väzenského prostredia, kde elektronická komunikácia obvinených nie je štandardne dostupná.
 
 ### § 60b
-**Doslovné znění:**
+**Doslovné znenie:**
 > Príslušnosť
 >
 > (1) Konanie vo veciach súvisiacich s výkonom väzby v prvom stupni uskutočňuje a rozhoduje v ňom príslušník zboru alebo zamestnanec zboru určený podľa tohto zákona (ďalej len „oprávnený orgán“).
@@ -255,7 +255,7 @@ Ustanovenie zavádza pojem „oprávnený orgán“ ako legislatívnu skratku pr
 Konanie o trovách výkonu väzby je zverené priamo riaditeľovi ústavu - ide o najvyššiu funkciu v rámci ústavu, čo zodpovedá významu tejto agendy (systematické finančné nároky štátu voči všetkým odsúdeným, ktorí prešli väzbou v danom ústave). Konanie o zvýšených trovách naopak rozhoduje určený príslušník alebo zamestnanec, keďže ide o individuálne, operatívnejšie posudzované prípady. Odsek 7 stanovuje pravidlá miestnej príslušnosti naviazané buď na miesto výkonu väzby, miesto jej ukončenia (pri trovách, kde je rozhodujúci konečný zúčtovací moment), alebo miesto vzniku rozhodnej skutočnosti (pri náhrade škody a zhabaní veci, kde je to miesto, kde došlo k udalosti zakladajúcej konanie). Odsek 8 napokon umožňuje z dôvodu urýchlenia alebo iného dôležitého dôvodu postúpiť vec inému vecne príslušnému orgánu - typicky v prípadoch, keď bol obvinený medzičasom premiestnený a pôvodne príslušný orgán by mal sťažený prístup k dôkazom alebo k samotnému obvinenému.
 
 ### § 60c
-**Doslovné znění:**
+**Doslovné znenie:**
 > Účastník konania
 >
 > Účastníkom konania je obvinený, ktorý dal svojím správaním podnet na začatie konania; účastníkom konania je aj ten, kto tvrdí, že môže byť rozhodnutím podľa tohto zákona vo svojich právach, právom chránených záujmoch alebo povinnostiach priamo dotknutý, a to až do času, pokiaľ sa preukáže opak.
@@ -263,7 +263,7 @@ Konanie o trovách výkonu väzby je zverené priamo riaditeľovi ústavu - ide 
 Ustanovenie definuje okruh účastníkov konania dvoma kategóriami. Prvou je obvinený, ktorého vlastné konanie (napríklad disciplinárne previnenie alebo spôsobenie škody) dalo podnet na začatie konania - ide o typický, najčastejší prípad účastníctva. Druhou, širšou kategóriou je ktokoľvek, kto tvrdí, že môže byť rozhodnutím vydaným podľa tohto zákona priamo dotknutý na svojich právach, právom chránených záujmoch alebo povinnostiach - táto kategória umožňuje účastníctvo aj iným osobám než samotnému obvinenému (napríklad inému obvinenému poškodenému na zdraví v konaní o náhrade škody podľa § 55 ods. 1 písm. a)). Zákon pritom stanovuje procesne výhodnú domnienku - takéto tvrdenie o dotknutosti sa považuje za opodstatnené (a teda zakladajúce účastníctvo) až do času, kým sa nepreukáže opak, čím sa predchádza tomu, aby bola osoba svojvoľne vylúčená z konania len na základe predbežného úsudku oprávneného orgánu o tom, že dotknutá nie je.
 
 ### § 60d
-**Doslovné znění:**
+**Doslovné znenie:**
 > Začatie konania
 >
 > (1) Konanie sa začína na základe vlastného zistenia oprávneného orgánu, na návrh ktoréhokoľvek príslušníka zboru alebo zamestnanca zboru, na podnet iného správneho orgánu43a) alebo na základe záznamu spísaného na predpísanom tlačive (ďalej len „záznam“). Zo záznamu musia byť zrejmé údaje o disciplinárnom previnení, o spôsobení škody alebo o iných okolnostiach oprávňujúcich začatie konania.
@@ -281,7 +281,7 @@ Ustanovenie upravuje viaceré cesty, ktorými sa konanie podľa § 60a môže za
 Odsek 2 stanovuje dvojročnú prekluzívnu lehotu, po uplynutí ktorej už vo veci nemožno konať - lehota plynie od rozhodnej skutočnosti, pričom pri konaní o trovách je touto skutočnosťou doručenie uznesenia súdu o povinnosti nahradiť trovy miestne príslušnému ústavu (nie samotné väzobné stíhanie). Odsek 3 stanovuje pomerne krátke, administratívnemu konaniu zodpovedajúce lehoty na rozhodnutie - 30 dní ako pravidlo, 60 dní pri zvlášť zložitých prípadoch, čo má zabrániť zbytočným prieťahom v citlivej oblasti disciplinárnej a majetkovej zodpovednosti. Odsek 4 určuje okamih začatia konania (prvý úkon oprávneného orgánu voči účastníkovi) a výslovne vylučuje formálne písomné oznámenie o začatí konania - ide o zjednodušenie typické pre tento osobitný procesný režim, odlišné od klasického správneho konania. Odsek 5 napokon stanovuje de minimis prah 20 eur, pod ktorý sa konanie o náhrade škody vôbec nezačína - administratívne náklady na vedenie konania by pri takto nízkych sumách prevyšovali jeho ekonomický zmysel.
 
 ### § 60e
-**Doslovné znění:**
+**Doslovné znenie:**
 > Zastavenie konania
 >
 > (1) Konanie oprávnený orgán zastaví, ak
@@ -300,7 +300,7 @@ Ustanovenie taxatívne vymenúva sedem dôvodov, pre ktoré musí oprávnený or
 Odsek 2 vylučuje odvolanie proti rozhodnutiu o zastavení konania a pri dôvodoch podľa písmen e) až g) dokonca nevyžaduje vydanie formálneho rozhodnutia - postačuje jednoduchý záznam v spise, čo zodpovedá ich povahe objektívnych, nespochybniteľných skutočností (smrť, uzavretá dohoda, uplynutá lehota), pri ktorých by formálne rozhodovacie konanie bolo nadbytočné.
 
 ### § 60f
-**Doslovné znění:**
+**Doslovné znenie:**
 > Lehoty
 >
 > (1) Ak je to potrebné, oprávnený orgán určí na vykonanie úkonu v konaní primeranú lehotu.
@@ -312,7 +312,7 @@ Odsek 2 vylučuje odvolanie proti rozhodnutiu o zastavení konania a pri dôvodo
 Ustanovenie preberá štandardné pravidlá počítania procesných lehôt známe z iných procesných predpisov (napríklad Správneho poriadku alebo Civilného sporového poriadku), čo prispieva k predvídateľnosti a jednotnému výkladu naprieč rôznymi typmi konania podľa tejto hlavy. Odsek 1 dáva oprávnenému orgánu diskréciu určiť primeranú lehotu na vykonanie úkonu vždy, keď to konanie vyžaduje. Odsek 2 upravuje techniku počítania dní - vylúčenie prvého dňa (deň rozhodnej skutočnosti sa nezapočítava), posun konca lehoty pripadajúceho na víkend alebo sviatok na najbližší pracovný deň a osobitné pravidlo pre hodinové lehoty, ktoré plynú od samotného začatia úkonu. Odsek 3 chráni účastníka konania pred dôsledkami omeškania spôsobeného poštovou prepravou - lehota je zachovaná už samotným podaním na pošte v posledný deň lehoty, ak je adresované príslušnému oprávnenému orgánu, pričom v prípade pochybností platí vyvrátiteľná domnienka zachovania lehoty v prospech účastníka.
 
 ### § 60g
-**Doslovné znění:**
+**Doslovné znenie:**
 > Oznamovanie a doručovanie
 >
 > (1) Ak sa v § 46 ods. 8 alebo v tejto hlave neustanovuje inak, rozhodnutie sa oznamuje ústnym vyhlásením a, ak to nie je možné, doručením písomného vyhotovenia rozhodnutia do vlastných rúk.
@@ -334,7 +334,7 @@ Ustanovenie upravuje spôsob oznamovania a doručovania rozhodnutí, ktorý zodp
 Odsek 4 rieši situáciu, keď priame doručenie nie je možné (napríklad účastník bol medzičasom prepustený alebo premiestnený) - nastupuje doručovanie poštovým podnikom formou doporučenej zásielky s doručenkou „do vlastných rúk“ na poslednú známu adresu, pričom zákon upravuje aj fikciu doručenia dňom vrátenia nedoručenej zásielky, ak si ju adresát na pošte neprevzal, a to bez ohľadu na to, či sa o uložení skutočne dozvedel - ide o štandardný mechanizmus známy zo správneho a civilného procesu, ktorý zabraňuje účelovému vyhýbaniu sa doručovaniu. Odsek 5 upravuje dôkaz o oznámení prostredníctvom podpisu účastníka, a pre prípad jeho odmietnutia stanovuje procedúru potvrdenia treťou osobou - takéto odmietnutie potvrdenia sa napriek tomu považuje za deň oznámenia, o čom musí byť účastník vopred poučený, čím sa predchádza obštrukciám spočívajúcim v odopieraní podpisu s cieľom oddialiť plynutie lehôt. Odsek 6 zohľadňuje prípad ustanoveného opatrovníka (napríklad pri obvinenom so zbavenou alebo obmedzenou spôsobilosťou na právne úkony), ktorému sa rozhodnutie oznamuje popri účastníkovi. Odsek 7 napokon rozširuje celý tento režim primerane aj na doručovanie iných písomností v konaní, nielen samotných rozhodnutí.
 
 ### § 60h
-**Doslovné znění:**
+**Doslovné znenie:**
 > Podklad rozhodnutia
 >
 > (1) Oprávnený orgán je povinný zistiť presne a úplne skutočný stav veci, a to v rozsahu nevyhnutnom na jeho rozhodnutie, a na ten účel si obstarať potrebné podklady na rozhodnutie; pritom nie je viazaný len návrhmi účastníkov konania. Priznanie obvineného nezbavuje oprávnený orgán povinnosti preskúmať a dostupnými prostriedkami zistiť skutkový stav veci.
@@ -360,7 +360,7 @@ Odsek 2 zavádza voľný dôkazný systém (numerus apertus dôkazných prostrie
 Odsek 4 podrobne upravuje svedeckú výpoveď - všeobecnú svedeckú povinnosť vypovedať pravdivo a nič nezamlčať, doplnenú o právo odoprieť výpoveď z dôvodu hrozby trestného stíhania sebe alebo blízkej osobe (analógia k Trestnému poriadku), a osobitne aj o právo odoprieť výpoveď z dôvodu spovedného tajomstva alebo mlčanlivosti osoby poverenej pastoračnou starostlivosťou - ide o pomerne nezvyčajné, no v prostredí väzenskej duchovnej služby praktické ustanovenie chrániace dôvernosť duchovného poradenstva. Odsek 5 rieši ochranu totožnosti ohrozeného svedka utajením jeho identifikačných údajov so súhlasom riaditeľa ústavu a bezpečným uložením materiálov umožňujúcich zistenie totožnosti u špecializovaného útvaru preventívno-bezpečnostnej služby - obdobný mechanizmus ako inštitút utajeného svedka v trestnom konaní. Odsek 6 dáva oprávnenému orgánu právomoc dočasne zaistiť vec alebo listinu potrebnú na objasnenie skutku a uložiť aj osobe mimo konania povinnosť predložiť listinu, pričom náklady tejto tretej osobe hradí oprávnený orgán. Odsek 7 zakotvuje viazanosť už právoplatne vyriešenou prejudiciálnou otázkou (rei iudicatae) a odsek 8 zásadu voľného hodnotenia dôkazov, ktorá je štandardom naprieč všetkými procesnými odvetviami slovenského práva.
 
 ### § 60i
-**Doslovné znění:**
+**Doslovné znenie:**
 > Rozhodnutie
 >
 > (1) Rozhodnutie musí byť v súlade s právnymi predpismi, musí vychádzať zo spoľahlivo zisteného skutkového stavu a obsahovať výrok, odôvodnenie a poučenie o odvolaní. V písomnom vyhotovení rozhodnutia sa uvedie, kto rozhodnutie vydal, dátum vydania rozhodnutia a označenie účastníka konania. Rozhodnutie musí byť podpísané s uvedením hodnosti, mena, priezviska a funkcie toho, kto ho vydal, opatrené odtlačkom pečiatky so štátnym znakom a oznámené účastníkovi konania.
@@ -382,7 +382,7 @@ Ustanovenie stanovuje formálne a obsahové náležitosti rozhodnutia, ktoré sa
 Odsek 4 kladie dôraz na kvalitu poučenia o opravnom prostriedku - musí byť zrejmé, či je rozhodnutie konečné alebo odvolateľné, v akej lehote a u koho, ako aj to, či podlieha súdnemu prieskumu; nesprávne poučenie má procesné dôsledky upravené v § 60j ods. 4. Odsek 5 umožňuje opravu zrejmých chýb v písaní a počítaní bez návrhu, čo je bežný inštitút uľahčujúci nápravu formálnych nedostatkov bez potreby meritórneho odvolacieho konania. Odsek 6 definuje právoplatnosť ako stav, keď bolo rozhodnutie oznámené a nie je proti nemu prípustné odvolanie, zatiaľ čo odsek 7 rozlišuje vykonateľnosť rozhodnutí ukladajúcich plnenie (vykonateľné uplynutím lehoty na plnenie) od rozhodnutí bez uloženej povinnosti plnenia (vykonateľné nadobudnutím právoplatnosti alebo v prípade, že odvolanie nemá odkladný účinok) - toto rozlíšenie je kľúčové pre určenie okamihu, od ktorého možno pristúpiť k výkonu rozhodnutia podľa § 60l.
 
 ### § 60j
-**Doslovné znění:**
+**Doslovné znenie:**
 > Odvolacie konanie
 >
 > (1) Ak sa v § 41 ods. 2, § 42 ods. 4 alebo v tejto hlave neustanovuje inak, pokiaľ sa účastník konania odvolania písomne alebo ústne do zápisnice nevzdal, proti rozhodnutiu možno podať odvolanie do desiatich dní odo dňa oznámenia rozhodnutia.
@@ -423,7 +423,7 @@ Odsek 6 zakotvuje tzv. autoremedúru - orgán, ktorý rozhodnutie vydal, môže 
 Odsek 8 stanovuje lehotu 30 dní na rozhodnutie o odvolaní s možnosťou predĺženia na 60 dní v odôvodnených prípadoch, o čom musí byť účastník upovedomený. Odsek 9 vymedzuje rozsah a spôsoby vybavenia odvolania - úplný apelačný preskúmavací princíp (preskúmanie v celom rozsahu, nielen v rozsahu odvolacích námietok), s možnosťou doplnenia konania, a tromi typmi rozhodnutia: zmena alebo zrušenie (v disciplinárnom konaní výslovne len v prospech obvineného, čo vylučuje reformatio in peius), zamietnutie odvolania a potvrdenie, alebo zrušenie s vrátením na nové prejednanie, ak je to vhodnejšie z hľadiska možnosti iných skutkových záverov, rýchlosti alebo hospodárnosti - v takom prípade je prvostupňový orgán viazaný právnym názorom odvolacieho orgánu, čo je štandardný kasačný princíp. Odsek 10 umožňuje späťvzatie odvolania s následkom straty možnosti opätovného odvolania proti tomu istému rozhodnutiu a odsek 11 uzatvára opravný systém vylúčením ďalšieho odvolania proti rozhodnutiu o odvolaní, čím sa potvrdzuje jednostupňovosť tohto správneho preskúmavacieho mechanizmu.
 
 ### § 60k
-**Doslovné znění:**
+**Doslovné znenie:**
 > Dohoda na dobrovoľné plnenie
 >
 > Pred vydaním rozhodnutia môžu v konaní o náhrade škody a v konaní o zvýšených trovách účastník konania a oprávnený orgán uzavrieť písomnú dohodu na dobrovoľné plnenie.
@@ -431,7 +431,7 @@ Odsek 8 stanovuje lehotu 30 dní na rozhodnutie o odvolaní s možnosťou predĺ
 Ustanovenie vytvára priestor pre zmierlivé, mimorozhodovacie vybavenie veci v dvoch typoch konania - o náhrade škody a o zvýšených trovách - formou písomnej dohody o dobrovoľnom plnení uzavretej pred vydaním rozhodnutia. Ide o alternatívu k autoritatívnemu rozhodnutiu, ktorá môže byť výhodná pre obe strany - obvinený sa vyhne formálnemu rozhodovaciemu konaniu (a prípadne aj negatívnym dôsledkom spojeným so záznamom o vydanom rozhodnutí), zatiaľ čo ústav získa istotu dobrovoľnej úhrady bez rizika zdĺhavého vymáhania. Uzavretie takejto dohody je zároveň jedným zo zákonných dôvodov zastavenia konania podľa § 60e ods. 1 písm. f), keďže dohodou odpadá potreba meritórneho rozhodnutia o veci.
 
 ### § 60l
-**Doslovné znění:**
+**Doslovné znenie:**
 > Výkon rozhodnutia
 >
 > (1) Ak účastník konania nesplní v určenej lehote dobrovoľne povinnosť uloženú mu rozhodnutím, rozhodnutie vykonáva a pohľadávku vymáha ústav, ktorý pohľadávku spravuje;43b) ak účastník konania bol z väzby alebo z výkonu trestu odňatia slobody prepustený, rozhodnutie vykonáva a pohľadávku vymáha generálne riaditeľstvo podľa všeobecného predpisu o správnom konaní43b) ako jej správca.
@@ -445,7 +445,7 @@ Ustanovenie upravuje fázu nútenej realizácie právoplatného a vykonateľnéh
 Odsek 2 umožňuje kumuláciu viacerých spôsobov výkonu rozhodnutia v jednom konaní súčasne (napríklad zrážky z príjmu popri prikázaní pohľadávky z účtu), čím sa zvyšuje efektívnosť vymáhania. Odsek 3 napokon zavádza inštitút splátkovej dohody ako nástroj zohľadňujúci reálnu platobnú schopnosť povinného už po začatí výkonu rozhodnutia - dohoda musí byť písomná, uzatvára ju generálne riaditeľstvo na základe žiadosti povinného, ktorý nemôže dlh riadne a včas splniť naraz, pričom obsahuje štandardnú stratovú doložku (strata výhody splátok) pre prípad nezaplatenia niektorej splátky včas alebo zlepšenia sociálnych pomerov povinného, ktoré by umožnilo jednorazovú úhradu.
 
 ### § 60m
-**Doslovné znění:**
+**Doslovné znenie:**
 > Súčinnosť tretích osôb
 >
 > (1) Poisťovňa je na účely rozhodovania v konaní podľa tohto zákona alebo výkonu rozhodnutia povinná oznámiť ústavu alebo generálnemu riaditeľstvu na jeho žiadosť výplaty poistných plnení obvineným.
@@ -469,7 +469,7 @@ Odsek 3 rozširuje súčinnostnú povinnosť na štátne orgány, obce, notárov
 Odsek 6 stanovuje zásadu bezodplatnosti súčinnosti - tretie osoby nemajú nárok na úhradu nákladov spojených s poskytnutím súčinnosti, čo je odlišné od úpravy v § 60h ods. 6, kde sa náklady tretej osobe pri predložení listiny v konaní hradia; tento rozdiel možno vysvetliť tým, že súčinnosť podľa § 60m sa spravidla obmedzuje na poskytnutie už existujúcich evidovaných údajov bez väčšej dodatočnej námahy. Odsek 7 napokon umožňuje elektronickú formu žiadosti so zachovaním účinkov písomnej formy, ak je vykonaná spôsobom podľa osobitného predpisu o elektronickej komunikácii verejnej správy, čo do istej miery zmierňuje inak striktne listinný charakter konania podľa § 60a ods. 3.
 
 ### § 60n
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Rozhodnutie o uložení disciplinárnej odmeny a rozhodnutie o uložení disciplinárneho trestu nie je preskúmateľné súdom; to neplatí, ak ide o rozhodnutie o uložení disciplinárneho trestu za konanie obvineného, ktoré má znaky priestupku.
 >
 > (2) Ak pohľadávka štátu vznikla na základe rozhodnutia vydaného podľa tohto zákona, úroky z omeškania sa neuplatňujú a nevymáhajú.
@@ -477,7 +477,7 @@ Odsek 6 stanovuje zásadu bezodplatnosti súčinnosti - tretie osoby nemajú ná
 Odsek 1 vylučuje súdny prieskum rozhodnutí o disciplinárnej odmene a disciplinárnom treste - ide o vnútroorganizačné opatrenia režimovej povahy, pri ktorých zákonodarca uprednostnil rýchlosť a operatívnosť rozhodovania pred plným súdnym prieskumom. Výnimka sa uplatní tam, kde konanie obvineného, za ktoré bol disciplinárne potrestaný, súčasne napĺňa znaky priestupku - v takom prípade ide fakticky o represívne opatrenie s trestnoprávnym (v širšom zmysle) charakterom, na ktoré sa v zmysle judikatúry Európskeho súdu pre ľudské práva k pojmu „trestné obvinenie" podľa článku 6 Dohovoru vzťahujú prísnejšie procesné záruky vrátane práva na prístup k súdu, a preto zákon v tomto rozsahu súdny prieskum výslovne zachováva. Odsek 2 stanovuje osobitné pravidlo, že pri pohľadávkach štátu vzniknutých na základe rozhodnutí podľa tohto zákona (trovy, zvýšené trovy, náhrada škody) sa neuplatňujú a nevymáhajú úroky z omeškania - ide o zvýhodnenie povinného obvineného oproti všeobecnému občianskoprávnemu režimu, ktoré zohľadňuje jeho spravidla obmedzené majetkové pomery a predchádza neúmernému nárastu dlhu počas dlhotrvajúceho výkonu trestu.
 
 ### § 60o
-**Doslovné znění:**
+**Doslovné znenie:**
 > Preskúmanie rozhodnutia mimo odvolacieho konania
 >
 > (1) Ak sa dodatočne zistí, že právoplatné rozhodnutie o uložení disciplinárneho trestu je v rozpore so zákonom alebo iným právnym predpisom, riaditeľ ústavu ho zruší.
@@ -493,7 +493,7 @@ Ustanovenie zavádza mimoriadny prieskumný inštitút obdobný preskúmaniu roz
 Odsek 2 stanovuje dôležité interpretačné pravidlo - posudzuje sa výlučne právny a skutkový stav v čase vydania pôvodného rozhodnutia, nie dodatočne zmenené okolnosti, čo zabraňuje zneužitiu tohto inštitútu na obchádzanie riadneho opravného systému pri zmene pomerov nastalej až po rozhodnutí. Odsek 3 stanovuje pomerne krátku, objektívnu šesťmesačnú lehotu od nadobudnutia právoplatnosti, po uplynutí ktorej už tento mimoriadny prieskum nemožno vykonať, čím sa chráni právna istota. Odsek 4 napokon výslovne vylučuje, aby mal obvinený na vykonanie tohto prieskumu právny nárok - iniciatíva na jeho vykonanie teda leží výlučne na riaditeľovi ústavu (prípadne na podnete, ktorý riaditeľ vyhodnotí), a obvinený sa nemôže úspešne domáhať jeho vykonania súdnou cestou, hoci v praxi môže dať podnet, ktorý riaditeľ posúdi.
 
 ### § 61
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Tam, kde sa v tomto zákone hovorí o ústave, rozumie sa tým aj nemocnica.
 >
 > (2) Ustanovenia tohto zákona sa na obvinených umiestnených v nemocnici, v zdravotníckom zariadení v ústave alebo v inom zdravotníckom zariadení uplatňujú primerane podľa zdravotného stavu obvineného, odporúčania lekára a prostredia, v ktorom sa obvinený nachádza.
@@ -513,7 +513,7 @@ Odsek 3 upravuje analogickú modifikáciu vo vzťahu k obvinenému, ktorý má s
 Odsek 5 rozširuje definíciu kolúznej väzby nad rámec formálneho rozhodnutia o vzatí do väzby z kolúznych dôvodov - do tejto kategórie zaraďuje aj obvineného, voči ktorému bol podľa § 71 ods. 1 písm. b) alebo ods. 3 písm. b) Trestného poriadku podaný len návrh na vzatie do väzby alebo na zmenu dôvodov väzby z kolúznych dôvodov, a to už od podania návrhu až do právoplatného rozhodnutia o ňom, o čom musí byť ústav bez zbytočného odkladu informovaný. Táto úprava má praktický zmysel - obvinený, u ktorého reálne hrozí kolúzne konanie a je o tom už podaný návrh, by mal podliehať zodpovedajúcim obmedzeniam (napríklad pri návštevách podľa § 50 ods. 2) ešte pred formálnym rozhodnutím súdu, aby sa nezmaril samotný účel, pre ktorý sa návrh podáva. Odsek 6 napokon rozširuje pojem cely aj na izbu v zmiernenom režime, čím sa zjednocuje terminológia použitá v predchádzajúcich ustanoveniach upravujúcich práva, povinnosti a zákazy obvinených bez ohľadu na to, či je obvinený ubytovaný v cele alebo v miernejšej izbe.
 
 ### § 62
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Na účely ochrany života a zdravia obvinených, príslušníkov zboru a iných osôb možno vybaviť kamerovým systémom kompenzačnú miestnosť, bezpečnostné cely a cely, v ktorých
 > a) sa vykonáva disciplinárny trest celodenného umiestnenia do cely disciplinárneho trestu podľa § 40 ods. 3 písm. e) alebo disciplinárny trest umiestnenia do samoväzby podľa § 40 ods. 3 písm. f),
 > b) je umiestnený obvinený, ktorý je ohrozeným svedkom alebo chráneným svedkom, alebo obvinený uvedený v § 39 ods. 2 písm. b), d) a e) Trestného zákona,
@@ -531,7 +531,7 @@ Ustanovenie legalizuje použitie kamerového systému v presne vymedzenom okruhu
 Odsek 2 vyžaduje, aby bolo vybavenie cely kamerovým systémom obvinenému oznámené - ide o transparentnostnú záruku, ktorá vylučuje skryté sledovanie a umožňuje obvinenému vedieť, že je jeho pobyt v cele monitorovaný, čo má význam aj z hľadiska ochrany osobných údajov a súkromia. Odsek 3 dopĺňa širší rámec technických prostriedkov kontroly pohybu a činnosti obvinených nad rámec samotného kamerového systému - stavebné, ženijné a technické prostriedky (napríklad mreže, uzamykacie systémy), spojovacie a signálno-bezpečnostné prostriedky (napríklad privolávacie systémy, poplašné zariadenia) a informačný systém evidujúci pohyb a činnosti - tieto nástroje spoločne tvoria technickú infraštruktúru zaisťujúcu bezpečnosť a primeranú izoláciu v ústave.
 
 ### § 63
-**Doslovné znění:**
+**Doslovné znenie:**
 > Osobné údaje o obvinenom a odoberanie identifikačných znakov
 >
 > (1) Zbor na účely zabezpečenia činností súvisiacich s účelom výkonu väzby spracováva osobné údaje o obvinenom v rozsahu identifikačných znakov a údajov podľa osobitného predpisu,45) ako aj údaje potrebné na naplnenie práv podľa tohto zákona, bezpečný výkon väzby, identifikáciu rizika násilného správania, sebapoškodenia a rizika úteku. V súlade s uvedeným účelom zbor spracúva tieto údaje:
@@ -561,7 +561,7 @@ Ustanovenie predstavuje osobitnú právnu úpravu spracúvania osobných údajov
 Odsek 2 vylučuje informačnú povinnosť zboru voči obvinenému (respektíve dotknutej osobe v zmysle predpisov o ochrane osobných údajov) o obsahu najcitlivejších kategórií údajov - sociálno-anamnestických údajov, poznatkov o priebehu výkonu väzby, vyhodnotení bezpečnostného rizika, ochrane totožnosti ako svedka a predchádzajúcej trestnej činnosti, ako aj o metodike diagnostických nástrojov. Táto výnimka z bežného práva na informácie o spracúvaných údajoch je odôvodnená legitímnym záujmom na zachovaní funkčnosti bezpečnostných a diagnostických mechanizmov - ak by obvinený poznal presný obsah a metodiku vyhodnocovania rizika, mohol by tieto poznatky zneužiť na obchádzanie bezpečnostných opatrení alebo na ohrozenie osoby, ktorej totožnosť sa chráni. Odsek 3 oprávňuje zbor vyžiadať si odpis registra trestov ako nevyhnutný podklad pre spracúvanie údajov o predchádzajúcej trestnej činnosti. Odsek 4 napokon umožňuje zboru získavať a spracúvať údaje z informačných systémov verejnej správy prostredníctvom elektronickej komunikácie, a to nielen na účely spracúvania osobných údajov podľa odseku 1, ale aj pre potreby konania podľa ôsmej hlavy a správne vykonávanie odvodov a zrážok z pracovnej odmeny - toto prepojenie na centrálne informačné systémy štátnej správy zefektívňuje overovanie údajov bez nutnosti ich opakovaného vyžadovania od obvineného.
 
 ### § 64
-**Doslovné znění:**
+**Doslovné znenie:**
 > Predbežná väzba, vydávacia väzba a väzba na zabezpečenie výkonu cudzieho rozhodnutia
 >
 > (1) Ustanovenia tohto zákona sa vzťahujú aj na výkon predbežnej väzby, vydávacej väzby a väzby na zabezpečenie výkonu cudzieho rozhodnutia.45a)
@@ -573,7 +573,7 @@ Ustanovenie rozširuje pôsobnosť celého zákona aj na osobitné, medzinárodn
 Odsek 2 zveruje súdu, ktorý rozhodol o vzatí do niektorej z týchto osobitných foriem väzby, právomoc uplatniť obmedzenia práv podľa § 19 až 21 (práv súvisiacich so stykom s vonkajším svetom - návštevy, korešpondencia a podobné práva). Táto úprava reflektuje špecifiká medzinárodnej spolupráce v trestných veciach, kde môže existovať zvýšené riziko marenia extradičného alebo uznávacieho konania (napríklad únik informácií do cudzieho štátu, kde má osoba silné väzby), a preto zákon zveruje rozhodovanie o prípadných obmedzeniach priamo súdu vedúcemu príslušné konanie, nie ústavu, ktorý by takéto medzinárodnoprávne súvislosti nemusel vedieť plne posúdiť.
 
 ### § 66
-**Doslovné znění:**
+**Doslovné znenie:**
 > Splnomocňovacie ustanovenie
 >
 > (1) Ministerstvo spravodlivosti Slovenskej republiky ustanoví všeobecne záväzným právnym predpisom podrobnosti o
@@ -601,7 +601,7 @@ Splnomocňovacie ustanovenie zveruje Ministerstvu spravodlivosti právomoc vyda�
 Odsek 2 obsahuje pozoruhodné ustanovenie umožňujúce ministrovi spravodlivosti schváliť overovanie nových metód zaobchádzania s obvinenými, ktoré sa odchyľujú od zákona - ide o akýsi legislatívny „experimentálny režim“, ktorý však zákon jednosmerne obmedzuje výlučne na metódy znamenajúce pre obvinených zmiernenie obmedzenia ich občianskych práv. Táto asymetria je dôležitá - minister nemôže schváliť experimentálnu metódu, ktorá by práva obvinených ďalej obmedzovala nad rámec zákona, čo zabraňuje obchádzaniu zákonných záruk pod zámienkou pilotného overovania a súčasne umožňuje postupné zavádzanie progresívnejších, na ľudské práva citlivejších prístupov k zaobchádzaniu s obvinenými skôr, než sa formálne premietnu do zákona samotného.
 
 ### § 67
-**Doslovné znění:**
+**Doslovné znenie:**
 > (1) Ak obvinený požiadal pred 1. júlom 2006 o nákup potravín a vecí osobnej potreby alebo o vykonanie iných finančných operácií a o žiadosti nebolo ešte rozhodnuté, postupuje sa podľa tohto zákona; ak o žiadosti už bolo rozhodnuté, pri nákupe potravín a vecí osobnej potreby alebo pri vykonávaní iných finančných operácií sa postupuje podľa doterajších predpisov.
 >
 > (2) Ak obvinený zavinene spôsobil škodu na majetku štátu v správe ústavu pred 1. júlom 2006 a o náhrade škody na majetku štátu v správe ústavu riaditeľ ústavu ešte nerozhodol, návrh nebol podaný na súd alebo súd ešte o návrhu nerozhodol, postupuje sa podľa doterajších predpisov.
@@ -623,13 +623,13 @@ Odsek 3 a 4 upravujú prechodný výpočet trov výkonu väzby pri väzbách trv
 Odsek 5 rieši analogicky ako odsek 2 nedokončené konania o zvýšených trovách výkonu väzby vzniknutých pred účinnosťou zákona. Odsek 6 stanovuje, že zo zostatku pohľadávok predpísaných od 1. septembra 2002 sa neplatia úroky z omeškania podľa osobitného predpisu - ide o rozšírenie zásady bezúročnosti pohľadávok štátu voči obvineným (známej už z § 60n ods. 2) aj na staršie pohľadávky vzniknuté pred účinnosťou aktuálneho znenia. Odsek 7 napokon rozširuje pôsobnosť určitých ustanovení zákona (§ 7 ods. 2 písm. d) a § 37 ods. 3 písm. b), ktoré sa vzťahujú na osobitnú kategóriu obvinených) aj na osoby stíhané pre trestné činy podľa predchádzajúceho Trestného zákona č. 140/1961 Zb. - historického kódexu platného pred rekodifikáciou trestného práva v roku 2005, čím sa zabezpečuje, že aj obvinení stíhaní ešte podľa starej skutkovej klasifikácie trestných činov požívajú rovnaký štandard zaobchádzania ako tí, ktorých trestná vec sa posudzuje podľa aktuálneho Trestného zákona.
 
 ### § 68
-**Doslovné znění:**
+**Doslovné znenie:**
 > Ustanovenia tohto zákona sa vzťahujú aj na výkon väzby, o ktorej bolo rozhodnuté pred 1. júlom 2006, a väzba trvá aj po 1. júli 2006, ak § 67 neustanovuje inak.
 
 Ustanovenie funguje ako všeobecné uzatváracie pravidlo časovej pôsobnosti zákona vo vzťahu k § 67 - potvrdzuje, že nový zákon sa uplatňuje aj na väzby, o ktorých bolo rozhodnuté ešte podľa predchádzajúcej právnej úpravy (pred 1. júlom 2006), pokiaľ táto väzba naďalej trvá aj po nadobudnutí účinnosti nového zákona, a to v celom rozsahu okrem výslovných odchýlok upravených v § 67. Ide teda o princíp okamžitej aplikability novej právnej úpravy na trvajúce právne vzťahy (nepravá retroaktivita), modifikovaný len tam, kde § 67 z dôvodu ochrany legitímnych očakávaní alebo praktickej nadväznosti na už začaté konania stanovuje osobitný prechodný režim.
 
 ### § 68a
-**Doslovné znění:**
+**Doslovné znenie:**
 > Prechodné ustanovenia k úpravám účinným od 1. januára 2014
 >
 > (1) Disciplinárne konanie, konanie o trovách výkonu väzby, konanie o zvýšených trovách, konanie o náhrade škody a konanie súvisiace so zhabaním veci začaté pred 1. januárom 2014 sa dokončí podľa predpisov účinných do 31. decembra 2013.
@@ -651,7 +651,7 @@ Odsek 3 rozširuje aplikáciu aktuálnych ustanovení § 41 až 43 (upravujúcic
 Odsek 5 priznáva retroaktívny účinok pravidlu o obligatórnom upustení od vymáhania premlčanej pohľadávky (dnešný § 56 ods. 2, na ktorý odsek 5 vecne odkazuje ako na „§ 56 ods. 3“ v znení účinnom k dátumu novely) aj na pohľadávky vzniknuté pred 1. januárom 2014 - obvinení tak môžu namietať premlčanie aj pri starších dlhoch podľa nového, pre nich priaznivejšieho pravidla. Odsek 6 rieši technickú otázku prechodu účtovného systému obvinených - kto uhradil pohľadávku v kalendárnom mesiaci bezprostredne predchádzajúcom účinnosti novely, môže čerpať peňažné prostriedky zo svojho konta až do výšky tejto úhrady, čím sa predchádza dočasnému znevýhodneniu obvinených, ktorí splnili svoju povinnosť tesne pred zmenou právnej úpravy.
 
 ### § 68b
-**Doslovné znění:**
+**Doslovné znenie:**
 > Prechodné ustanovenie k úpravám účinným od 1. januára 2023
 >
 > Ak bol obvinený vzatý do väzby pred 1. januárom 2023 a riaditeľ ústavu ešte nerozhodol o trovách výkonu väzby, postupuje sa podľa predpisov účinných od 1. januára 2023.
@@ -659,7 +659,7 @@ Odsek 5 priznáva retroaktívny účinok pravidlu o obligatórnom upustení od v
 Na rozdiel od predchádzajúcich prechodných ustanovení, ktoré spravidla chránili nedokončené prípady dokončením podľa starého práva, toto ustanovenie k novele účinnej od 1. januára 2023 postupuje presne opačne - ak bol obvinený vzatý do väzby ešte pred týmto dátumom, ale riaditeľ ústavu o trovách výkonu väzby dovtedy nerozhodol, uplatní sa už nová právna úprava účinná od 1. januára 2023. Táto voľba zákonodarcu naznačuje, že novelizované pravidlá výpočtu alebo priznávania trov výkonu väzby boli z pohľadu obvineného priaznivejšie (prípadne že zjednotenie procesného postupu malo prednosť pred zachovaním starého režimu), a preto sa uprednostnilo okamžité rozšírenie nového režimu aj na doposiaľ nerozhodnuté, hoci skôr vzniknuté prípady.
 
 ### § 68c
-**Doslovné znění:**
+**Doslovné znenie:**
 > Prechodné ustanovenia k úpravám účinným od 1. júla 2026
 >
 > (1) Disciplinárny trest uložený právoplatným rozhodnutím do 30. júna 2026 sa vykoná podľa predpisov účinných od 1. júla 2026.
@@ -669,7 +669,7 @@ Na rozdiel od predchádzajúcich prechodných ustanovení, ktoré spravidla chr�
 Najnovšia skupina prechodných ustanovení sa viaže na novelu účinnú od 1. júla 2026 a pokračuje v prístupe naznačenom už pri novele z roku 2023 - prednosť dostáva okamžitá aplikácia nového znenia zákona aj na skôr vzniknuté prípady, namiesto dokončenia podľa pôvodných predpisov, ktoré bolo typické pre staršie prechodné ustanovenia (napríklad § 68a k novele z roku 2014). Odsek 1 stanovuje, že aj disciplinárny trest uložený právoplatným rozhodnutím pred 1. júlom 2026 sa vykoná už podľa nového znenia účinného od tohto dátumu - podobne ako pri novele z roku 2014 (§ 68a ods. 3) ide o rozšírenie aktuálnych, spravidla miernejších alebo procesne vyspelejších pravidiel výkonu trestu aj na staršie právoplatné rozhodnutia. Odsek 2 rozširuje tento princíp na všetky konania podľa ôsmej hlavy začaté pred 1. júlom 2026, ktoré sa dokončia už podľa novelizovaného znenia zákona - ide teda o dôsledné presadenie zásady okamžitej aplikability novej procesnej úpravy aj na už prebiehajúce konania, na rozdiel od zásady dokončenia podľa pôvodných predpisov, ktorú zákon uplatňoval pri predchádzajúcich prechodných obdobiach.
 
 ### § 69
-**Doslovné znění:**
+**Doslovné znenie:**
 > Zrušovacie ustanovenia
 >
 > Zrušujú sa:
@@ -684,7 +684,7 @@ Zrušovacie ustanovenie potvrdzuje, že zákon č. 221/2006 Z. z. predstavoval k
 Zjednotenie tejto predtým rozdrobenej právnej úpravy (jeden zákon plus štyri samostatné podzákonné predpisy) do jedného zákona doplneného jedinou vykonávacou vyhláškou vydanou na základe splnomocnenia podľa § 66 predstavovalo významné legislatívnotechnické zjednodušenie, ktoré zvýšilo prehľadnosť právnej úpravy výkonu väzby a zosúladilo terminológiu a systematiku naprieč všetkými čiastkovými otázkami, ktoré dovtedy upravovali samostatné, vzájomne nie vždy plne konzistentné predpisy.
 
 ### § 69a
-**Doslovné znění:**
+**Doslovné znenie:**
 > Transpozičné ustanovenie
 >
 > Týmto zákonom sa preberajú právne záväzné akty Európskej únie uvedené v prílohe.
@@ -692,7 +692,7 @@ Zjednotenie tejto predtým rozdrobenej právnej úpravy (jeden zákon plus štyr
 Transpozičné ustanovenie je štandardnou súčasťou slovenskej legislatívnej techniky pri zákonoch, ktorými sa do vnútroštátneho právneho poriadku preberajú záväzky vyplývajúce z práva Európskej únie - konkrétny výpočet transponovaných právne záväzných aktov (typicky smerníc týkajúcich sa napríklad procesných práv podozrivých a obvinených osôb, práva na informácie v trestnom konaní, práva na tlmočenie a preklad, alebo noriem upravujúcich normy pre podmienky zaobchádzania s osobami pozbavenými slobody) je súčasťou prílohy zákona, na ktorú toto ustanovenie odkazuje. Existencia takéhoto ustanovenia potvrdzuje, že úprava výkonu väzby v Slovenskej republike nie je čisto vnútroštátnou záležitosťou, ale reflektuje aj minimálne štandardy stanovené právom Európskej únie, ktorých dodržiavanie podlieha kontrole Európskej komisie a v konečnom dôsledku aj výkladovej právomoci Súdneho dvora Európskej únie.
 
 ### § 70
-**Doslovné znění:**
+**Doslovné znenie:**
 > Účinnosť
 >
 > Tento zákon nadobúda účinnosť 1. júla 2006 okrem § 12 ods. 3 a 4 a § 21, ktoré nadobúdajú účinnosť 1. júla 2007.
