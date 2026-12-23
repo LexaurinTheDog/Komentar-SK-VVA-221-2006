@@ -578,29 +578,48 @@ Odsek 2 zveruje súdu, ktorý rozhodol o vzatí do niektorej z týchto osobitný
 
 ### § 66
 **Doslovné znenie:**
-> Splnomocňovacie ustanovenie
+
+> **Splnomocňovacie ustanovenie**
 >
 > (1) Ministerstvo spravodlivosti Slovenskej republiky ustanoví všeobecne záväzným právnym predpisom podrobnosti o
+>
 > a) prijímaní, umiestňovaní, premiestňovaní a predvedení obvinených,
+>
 > b) zaobchádzaní s obvinenými,
+>
 > c) zabezpečovaní práv obvinených,
+>
 > d) nakladaní s peňažnými prostriedkami obvineného,
+>
 > e) zaraďovaní obvinených do práce, pracovnej odmene a podmienkach jej poskytovania,
+>
 > f) disciplinárnych odmenách, disciplinárnych trestoch a rozsahu disciplinárnej právomoci,
+>
 > g) diferencovanom výkone väzby,
+>
 > h) prepúšťaní obvinených,
+>
 > i) výkone väzby mladistvých, žien, cudzincov a osôb bez štátnej príslušnosti,
+>
 > j) účasti orgánov a organizácií na výkone väzby obvinených,
+>
 > k) nosení preukazu obvineného,
-> l) zrážkach z pracovnej odmeny, nemocenských dávok, úrazových dávok a poradí zrážok u obvineného,
+>
+> l) zrážkach z čistej pracovnej odmeny, nemocenských dávok, úrazových dávok a poradí zrážok u obvineného,
+>
 > m) určení trov výkonu väzby,
+>
 > n) určení výšky a náhrade škody na majetku štátu v správe ústavu,
+>
 > o) určení výšky a zrážkach na úhradu zvýšených trov výkonu väzby u obvineného,
+>
 > p) konaní vo veciach súvisiacich s výkonom väzby.
 >
 > (2) Minister spravodlivosti Slovenskej republiky je oprávnený vydať súhlas na overovanie nových, od tohto zákona odchylných metód pri zaobchádzaní s obvinenými, ak uplatnenie takých metód znamená pre obvinených zmiernenie obmedzenia ich občianskych práv.
 
-Splnomocňovacie ustanovenie zveruje Ministerstvu spravodlivosti právomoc vydať vykonávací všeobecne záväzný právny predpis (v praxi ide o vyhlášku), ktorý podrobne rozpracuje takmer všetky oblasti upravené zákonom len rámcovo - od prijímania a premiestňovania obvinených cez zaobchádzanie s nimi, zabezpečovanie ich práv, hospodárenie s ich peňažnými prostriedkami, zaraďovanie do práce, disciplinárnu oblasť, diferencovaný výkon väzby, prepúšťanie, osobitosti výkonu väzby zraniteľných skupín (mladiství, ženy, cudzinci), participáciu vonkajších orgánov a organizácií, až po technické detaily súvisiace s trovami výkonu väzby a s konaním podľa ôsmej hlavy. Rozsah splnomocnenia je typický pre právne úpravy väzenstva, kde zákon stanovuje základný rámec práv a povinností, zatiaľ čo detailné prevádzkové otázky (napríklad presný postup pri umiestňovaní, vzory tlačív, konkrétne parametre vybavenia) sa ponechávajú na podzákonnú úpravu s vyššou mierou flexibility pri prípadných zmenách.
+Splnomocňovacie ustanovenie zveruje Ministerstvu spravodlivosti právomoc vydať vykonávací všeobecne záväzný právny predpis (v praxi ide o vyhlášku), ktorý podrobne rozpracuje takmer všetky oblasti upravené zákonom len rámcovo - od prijímania a premiestňovania obvinených cez zaobchádzanie s nimi, zabezpečovanie ich práv, hospodárenie s ich peňažnými prostriedkami, zaraďovanie do práce, disciplinárnu oblasť, diferencovaný výkon väzby, prepúšťanie, osobitosti výkonu väzby zraniteľných skupín (mladiství, ženy, cudzinci a osoby bez štátnej príslušnosti), participáciu vonkajších orgánov a organizácií, nosenie preukazu obvineného, zrážky z príjmov obvineného, až po technické detaily súvisiace s trovami výkonu väzby, náhradou škody na majetku štátu a s konaním vo veciach súvisiacich s výkonom väzby. Rozsah splnomocnenia je typický pre právne úpravy väzenstva, kde zákon stanovuje základný rámec práv a povinností, zatiaľ čo detailné prevádzkové otázky (napríklad presný postup pri umiestňovaní, vzory tlačív, konkrétne parametre vybavenia) sa ponechávajú na podzákonnú úpravu s vyššou mierou flexibility pri prípadných zmenách.
+
+Od 1. 1. 2027 novela vykonaná zákonom č. 342/2026 Z. z. spresnila písmeno l) odseku 1: splnomocnenie sa už výslovne týka podrobností o zrážkach z čistej pracovnej odmeny (popri nemocenských dávkach, úrazových dávkach a poradí zrážok), nie z pracovnej odmeny bez bližšieho určenia. Zmocnenie sa tým terminologicky zosúlaďuje s § 32 ods. 5 a 6, podľa ktorých ústav najprv z pracovnej odmeny vykoná a odvedie zrážky podľa osobitných predpisov, zostatkom je čistá pracovná odmena a až z nej (spolu s nemocenskými a úrazovými dávkami) sa vykonávajú ďalšie zrážky. Vykonávací predpis preto musí pri úprave zrážok vychádzať z čistej pracovnej odmeny v tomto zmysle a jeho ustanovenia o zrážkach je potrebné vykladať v súlade s takto spresneným zmocnením.
 
 Odsek 2 obsahuje pozoruhodné ustanovenie umožňujúce ministrovi spravodlivosti schváliť overovanie nových metód zaobchádzania s obvinenými, ktoré sa odchyľujú od zákona - ide o akýsi legislatívny „experimentálny režim“, ktorý však zákon jednosmerne obmedzuje výlučne na metódy znamenajúce pre obvinených zmiernenie obmedzenia ich občianskych práv. Táto asymetria je dôležitá - minister nemôže schváliť experimentálnu metódu, ktorá by práva obvinených ďalej obmedzovala nad rámec zákona, čo zabraňuje obchádzaniu zákonných záruk pod zámienkou pilotného overovania a súčasne umožňuje postupné zavádzanie progresívnejších, na ľudské práva citlivejších prístupov k zaobchádzaniu s obvinenými skôr, než sa formálne premietnu do zákona samotného.
 

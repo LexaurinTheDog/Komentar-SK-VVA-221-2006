@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 7. 2026**). Nadväzuje na sesterský komentár k zákonu o výkone trestu odňatia slobody ([Komentar-SK-VTOS-475-2005](https://github.com/LexaurinTheDog/Komentar-SK-VTOS-475-2005)) na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog). Judikatúra bude doplnená neskôr.
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2027**). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027 (novela č. 342/2026 Z. z.); prepracované boli ustanovenia § 9, § 18 a § 66. Budúce znenia k dátumu aktualizácie evidované nie sú. Nadväzuje na sesterský komentár k zákonu o výkone trestu odňatia slobody ([Komentar-SK-VTOS-475-2005](https://github.com/LexaurinTheDog/Komentar-SK-VTOS-475-2005)) na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog). Judikatúra bude doplnená neskôr.
 
 ## Základné údaje
 
 - **Číslo:** 221/2006 Z. z., **Účinnosť od:** 1. júla 2006
-- **Konsolidované znenie k:** 1. 7. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2006/221/20260701.html)
+- **Konsolidované znenie k:** 1. 1. 2027, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2006/221/20270101.html)
 
 ## Metóda
 
