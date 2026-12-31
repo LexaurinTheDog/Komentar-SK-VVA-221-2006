@@ -572,6 +572,10 @@ Ustanovenie rozširuje pôsobnosť celého zákona aj na osobitné, medzinárodn
 
 Odsek 2 zveruje súdu, ktorý rozhodol o vzatí do niektorej z týchto osobitných foriem väzby, právomoc uplatniť obmedzenia práv podľa § 19 až 21 (práv súvisiacich so stykom s vonkajším svetom - návštevy, korešpondencia a podobné práva). Táto úprava reflektuje špecifiká medzinárodnej spolupráce v trestných veciach, kde môže existovať zvýšené riziko marenia extradičného alebo uznávacieho konania (napríklad únik informácií do cudzieho štátu, kde má osoba silné väzby), a preto zákon zveruje rozhodovanie o prípadných obmedzeniach priamo súdu vedúcemu príslušné konanie, nie ústavu, ktorý by takéto medzinárodnoprávne súvislosti nemusel vedieť plne posúdiť.
 
+**Nová žiadosť o súhlas s návštevou.** Ústavný súd odlíšil rozhodovanie o návšteve od konania o prípustnosti vydania. V posudzovanej veci považoval za účinný prostriedok nápravy ďalšiu žiadosť o súhlas, ktorej súd vyhovel. Približne šesť dní na rozhodnutie nepokladal za neprimeraný čas a pri plánovanej ceste príbuzných zo zahraničia zdôraznil význam včasného podania žiadosti.
+
+*Ústavný súd SR, uznesenie zo dňa 7. 7. 2010, [I. ÚS 257/2010](https://www.ustavnysud.sk/docDownload/39b0f9bd-ae51-488b-82cd-ca50f5e99043).*
+
 ### § 66
 **Doslovné znenie:**
 > Splnomocňovacie ustanovenie
